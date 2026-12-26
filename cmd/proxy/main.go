@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("proxy-version=baseline-v0")
+	fmt.Println("proxy-version=unreviewed-commit-B")
 }
